@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	zro "github.com/Lucifer07/zro-message-go"
+	zro "github.com/zro-message/zro-message-go"
 )
 
 func main() {

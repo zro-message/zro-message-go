@@ -1,3 +1,3 @@
-module github.com/Lucifer07/zro-message-go
+module github.com/zro-message/zro-message-go
 
 go 1.24

@@ -1,6 +1,6 @@
 # zro-message-go
 
-Official production-grade, **zero-dependency** native Go SDK for [**zromessage**](https://github.com/Lucifer07/zro-message) (`ZROv1` binary wire protocol).
+Official production-grade, **zero-dependency** native Go SDK for [**zromessage**](https://github.com/zro-message/zro-message) (`ZROv1` binary wire protocol).
 
 [![Go Version](https://img.shields.io/badge/go-1.24%2B-00ADD8?style=flat-square&logo=go)](https://go.dev/)
 [![Dependencies](https://img.shields.io/badge/dependencies-0%20(stdlib%20only)-brightgreen?style=flat-square)](#)
@@ -26,7 +26,7 @@ Official production-grade, **zero-dependency** native Go SDK for [**zromessage**
 ## Installation
 
 ```bash
-go get github.com/Lucifer07/zro-message-go
+go get github.com/zro-message/zro-message-go
 ```
 
 ---
@@ -43,7 +43,7 @@ import (
 	"log"
 	"time"
 
-	zro "github.com/Lucifer07/zro-message-go"
+	zro "github.com/zro-message/zro-message-go"
 )
 
 func main() {
